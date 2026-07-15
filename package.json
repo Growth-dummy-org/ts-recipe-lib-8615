@@ -1,0 +1,14 @@
+{
+  "name": "ts-recipe-lib-8615",
+  "version": "0.1.1",
+  "description": "TypeScript recipe utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
